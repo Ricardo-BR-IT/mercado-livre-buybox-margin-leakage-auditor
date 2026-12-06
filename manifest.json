@@ -1,0 +1,31 @@
+{
+  "slug": "mercado-livre-buybox-margin-leakage-auditor",
+  "name": "Mercado Livre Buybox & Margin Leakage Auditor",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce FinOps & Marketplace Intelligence",
+  "pitch_summary": "Automates continuous scraping of Mercado Livre buybox winners and shipping subsidies, instantly detecting hidden commission tier adjustments and margin bleed to recover up to R$ 14.5k monthly in uncollected seller rebates.",
+  "price_display": "R$ 299,90/mês",
+  "actions": [
+    "audit_buybox_winners",
+    "calculate_net_margin",
+    "reconcile_marketplace_payout"
+  ],
+  "sample_payload": {
+    "seller_id": "ML_BR_9928173",
+    "target_skus": [
+      "SKU-99281-X",
+      "SKU-44102-B"
+    ],
+    "max_competitor_price_diff": 0.05,
+    "include_fulfillment_fees": true,
+    "alert_threshold_pct": 12.5,
+    "notification_webhook": "https://api.merchantops.com.br/webhooks/apify"
+  },
+  "scopes": [
+    "actor:run",
+    "dataset:read",
+    "dataset:write",
+    "account:read"
+  ],
+  "payment_url": "https://buy.stripe.com/cNi6oJ68109I6G8dIv9N22L"
+}
